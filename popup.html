@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>Fluentify AI</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="wrap">
+    <h2>Fluentify AI</h2>
+
+    <label for="myLanguage">My language</label>
+    <div class="autocomplete" data-language-field="myLanguage">
+      <input
+        id="myLanguage"
+        type="text"
+        placeholder="Search language"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <div id="myLanguageSuggestions" class="suggestions hidden" role="listbox"></div>
+    </div>
+
+    <label for="otherLanguage">Other language</label>
+    <div class="autocomplete" data-language-field="otherLanguage">
+      <input
+        id="otherLanguage"
+        type="text"
+        placeholder="Search language"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <div id="otherLanguageSuggestions" class="suggestions hidden" role="listbox"></div>
+    </div>
+
+    <label for="speakerGender">My gender</label>
+    <select id="speakerGender">
+      <option value="neutral">Not specified</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+    </select>
+
+    <button id="saveBtn">Save settings</button>
+
+    <hr />
+
+    <label class="check-row">
+      <input type="checkbox" id="toneCheckbox" />
+      <span>Change tone</span>
+    </label>
+
+    <div id="toneOptions" class="tone-options hidden">
+      <label class="check-row small">
+        <input type="checkbox" id="formalCheckbox" />
+        <span>Formal</span>
+      </label>
+
+      <label class="check-row small">
+        <input type="checkbox" id="naturalCheckbox" />
+        <span>Natural</span>
+      </label>
+    </div>
+
+    <label class="check-row">
+      <input type="checkbox" id="grammarCheckbox" />
+      <span>Fix Grammar</span>
+    </label>
+
+    <button id="applyBtn">Apply to selected text</button>
+
+    <div id="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
